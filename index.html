@@ -144,6 +144,7 @@
     .figure-item img { width: 100%; border-bottom: 1px solid var(--rule); }
     .figure-item figcaption { padding: 0.875rem 1.125rem 1rem; font-size: 0.875rem; line-height: 1.55; color: var(--muted); }
     .figure-item figcaption .label { color: var(--ink); margin-right: 0.5rem; font-size: 0.6875rem; }
+    .project .figures { margin-top: 1.5rem; margin-bottom: 1.25rem; }
     @media (max-width: 760px) { .figures { grid-template-columns: 1fr; } }
 
     .project { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--rule); padding: 1.75rem 0 2.5rem; }
@@ -354,21 +355,20 @@
       <h2 class="section-title" id="projects-title">Projects</h2>
       <p class="lede">Our work spans theoretical frameworks, system design, and real-world pilots with underrepresented communities.</p>
 
-      <div class="figures">
-        <figure class="figure-item">
-          <img src="assets/figure1.png" alt="New Persona customization interface" width="2048" height="1229" loading="lazy" />
-          <figcaption><span class="label">Figure 1</span>New Persona customization.</figcaption>
-        </figure>
-        <figure class="figure-item">
-          <img src="assets/figure2.png" alt="Conversational tree diagram showing branching persona perspectives" width="2048" height="1228" loading="lazy" />
-          <figcaption><span class="label">Figure 2</span>The conversational tree diagram allows users to trace and rewind the lineage of ideas between various personas, each embodying a distinct perspective.</figcaption>
-        </figure>
-      </div>
-
       <article class="project">
         <div class="project-meta"><span class="badge badge-progress">Research Study</span><span class="label" style="color:var(--faint)">Plurality-Oriented AI</span></div>
         <h3>From Helpful Answers to Epistemic Rehearsal</h3>
         <p>This project explores how plurality-oriented LLM interfaces can help people reason through contested public questions without handing their judgment over to AI. The prototype brings together four distinct epistemic voices&mdash;a Possibility Explorer, Critical Challenger, Evidence Auditor, and Value and Assumption Examiner&mdash;alongside a diagnostic side panel that surfaces tensions and suggests possible next steps. Users remain in control of which voice to engage, how to direct the inquiry, and how to form a provisional, revisable judgment grounded in competing evidence, values, consequences, and stakeholder perspectives.</p>
+        <div class="figures">
+          <figure class="figure-item">
+            <img src="assets/figure1.png" alt="New Persona customization interface" width="2048" height="1229" loading="lazy" />
+            <figcaption><span class="label">Figure 1</span>New Persona customization.</figcaption>
+          </figure>
+          <figure class="figure-item">
+            <img src="assets/figure2.png" alt="Conversational tree diagram showing branching persona perspectives" width="2048" height="1228" loading="lazy" />
+            <figcaption><span class="label">Figure 2</span>The conversational tree diagram allows users to trace and rewind the lineage of ideas between various personas, each embodying a distinct perspective.</figcaption>
+          </figure>
+        </div>
         <div class="links">
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSceSkDJMvooPOvGu2pybI1nQGRCHyG0L0lRkncMFOxYtnYfXw/viewform" target="_blank" rel="noopener noreferrer" class="ext-link">
             Try the prototype
